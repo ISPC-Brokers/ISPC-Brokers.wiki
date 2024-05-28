@@ -2,17 +2,17 @@ _1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios
 
 Esta empresa es un sector de ISPC CBA que se dedica al desarrollo de proyectos informáticos y comprende como socios a los siguientes integrantes:
 
-- Santiago Rosso, COORDINADOR
-- Cristian Vellio
-- Fernando Rey
-- Mauricio Nahuel Pucheta
-- Paula Denise Sarmiento
+- Santiago Rosso, Programador COORDINADOR
+- Cristian Vellio, Programador y Relevamiento
+- Fernando Rey Programador, 
+- Mauricio Nahuel Pucheta, Programador y Testing
+- Paula Denise Sarmiento, Programador
 
 Nos registramos bajo la razón social ISPC BROKERS DATA SECTOR S.R.L. y nos matriculamos ante el Consejo Profesional de Ciencias Informáticas de la provincia de Córdoba bajo el marco legal de la  Ley 7642 del Ejercicio Profesional de Ciencias Informaticas acreditando todos los items en el artículo 15 de la ley enunciada anteriormente.
 
 Los socios fundadores deben acordar los términos y condiciones de su relación, incluyendo la distribución de acciones o participaciones, los derechos y obligaciones de cada socio y las cláusulas de salida.
 
-Se recomienda redactar un contrato de accionistas o socios que establezca las reglas de funcionamiento interno, la toma de decisiones y los procedimientos para resolver conflictos.
+Se recomienda redactar un contrato de accionistas o socios que establezca las reglas de funcionamiento interno, la toma de decisiones, las poíticas de la empresa y los procedimientos internos.
 
 _2. Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente._
 El código programado debe cumplir con las leyes de propiedad intelectual y no infringir derechos de autor. Las bases de datos deben cumplir con las regulaciones de protección de datos personales y garantizar la privacidad de los usuarios.
