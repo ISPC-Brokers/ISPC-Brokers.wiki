@@ -221,15 +221,6 @@ Cuando los programadores de una aplicación incurren en negligencia, es importan
 
 _12. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales._
 
-Notificación y Registro de la Denuncia: ARGBroker debe recibir formalmente la denuncia del usuario. Esto puede ocurrir a través de una comunicación escrita (correo electrónico, carta) o una denuncia verbal. La empresa debe registrar la denuncia, incluyendo detalles como la fecha, el nombre del denunciante y la naturaleza de la acusación.
-
-Investigación Interna: ARGBroker debe llevar a cabo una investigación interna para comprender los hechos y evaluar la validez de la denuncia. Esto implica revisar registros, comunicaciones y cualquier evidencia relevante.
-
-Contacto con el Denunciante: ARGBroker debe comunicarse con el denunciante para obtener más información y aclarar los detalles de la denuncia. Es importante tratar al denunciante con respeto y consideración.
-
-Evaluación Legal: La empresa debe consultar con su equipo legal para evaluar la situación. Esto incluye determinar si la denuncia tiene fundamento y si se ha infringido alguna ley o regulación.
-
-Notificación a la Autoridad Competente: Si la denuncia parece válida y se ha producido una violación de datos personales, ARGBroker debe notificar a la autoridad de protección de datos correspondiente. En Argentina, esta autoridad es la Agencia de Acceso a la Información Pública.
 **Seguridad de la Información y Confidencialidad**
 
 **Artículo 9:** Seguridad de los datos
@@ -249,4 +240,12 @@ El Profesional de Informática no debe aceptar en su propio beneficio comisiones
 _14. Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que legislación recurrió el mismo y como ARGBroker puede respaldarse jurídicamente._
 
 Recurrió a la **Ley 25.326 Protección de los Datos Personales,** pero a su vez ARGBroker está respaldada por sus derechos de autor ya que se encuentra inscripta en la DNDA según la Ley 11723 de Propiedad Intelectual.
+
+Notificación y Registro de la Denuncia: ARGBroker debe recibir formalmente la denuncia del usuario. Esto puede ocurrir a través de una comunicación escrita (correo electrónico, carta) o una denuncia verbal. La empresa debe registrar la denuncia, incluyendo detalles como la fecha, el nombre del denunciante y la naturaleza de la acusación.
+
+Investigación Interna: ARGBroker debe llevar a cabo una investigación interna para comprender los hechos y evaluar la validez de la denuncia. Esto implica revisar registros, comunicaciones y cualquier evidencia relevante.
+
+Contacto con el Denunciante: ARGBroker debe comunicarse con el denunciante para obtener más información y aclarar los detalles de la denuncia. Es importante tratar al denunciante con respeto y consideración.
+
+Evaluación Legal: La empresa debe consultar con su equipo legal para evaluar la situación. Esto incluye determinar si la denuncia tiene fundamento y si se ha infringido alguna ley o regulación.
 
