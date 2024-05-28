@@ -113,7 +113,9 @@ Tasa: 0,2 % del costo del ejemplar. Mínimo $ 4,11.
 A su vez el **ARTICULO 21** (Registro de archivos de datos. Inscripción) de la ley de protección de datos personales establece algunos criterios a tener en cuenta.
 
 _4.  Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial._
+
 Si alguno de los integrantes no se matricula estará ejerciendo de manera ilegal la profesión y segun el artículo 36 del Estatuto del consejo Profesional de Ciencias Informáticas, se labrará un sumario prevencional tendiente a calificar la conducta del encartado a fin que pueda ejercer su derecho a defensa. Se aplicarán los artículos 66 y 67 de la ley 7642 en correspondiente, aplicando o no las multas pertinentes y sanciones del artículo 68.
+
 Penalidades por Falta de Matriculación: Si un integrante no se matricula, podría enfrentar multas o sanciones administrativas a nivel provincial:
 
 Multas Administrativas: La autoridad competente puede imponer multas económicas al individuo o a la empresa. Estas multas varían según la gravedad de la infracción y pueden afectar significativamente las finanzas de la empresa.
@@ -122,9 +124,9 @@ Inhabilitación Temporal o Permanente: Además de las multas, el integrante no m
 
 Rechazo de Contrataciones o Proyectos: Las empresas y clientes pueden negarse a contratar a ARGBroker o a sus integrantes si no están debidamente matriculados. La falta de matriculación puede generar desconfianza y afectar la reputación de la empresa.
 
-Propiedad Intelectual y Código Replicado: La Ley de Propiedad Intelectual(LEY 11723) protege el código original de ISPC-BROKERS: Derechos de Autor: La Ley de Propiedad Intelectual otorga derechos de autor a los creadores de obras originales, incluido el código fuente. Cuando un programador o equipo de desarrollo crea un código desde cero, automáticamente se convierte en el titular de los derechos de autor sobre ese código.
-
 _5. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar a ARGBroker._
+
+La Ley de Propiedad Intelectual(LEY 11723) protege el código original de ISPC-BROKERS, la Ley otorga derechos de autor a los creadores de obras originales, incluido el código fuente. Cuando un programador o equipo de desarrollo crea un código desde cero, automáticamente se convierte en el titular de los derechos de autor sobre ese código.
 
 No es necesario registrar el código en una oficina de derechos de autor para que esté protegido. La protección es automática desde el momento en que se crea la obra. Sin embargo, registrar el código puede proporcionar evidencia adicional en caso de disputas legales.
 
