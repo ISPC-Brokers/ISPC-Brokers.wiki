@@ -143,9 +143,9 @@ Además de previa notificación al Tribunal Arbitral y de Disciplina sobre los m
     
 Los demás integrantes del grupo podrían emprender acciones legales civiles contra el infractor por violación de los derechos de autor según la Ley de Propiedad Intelectual (Ley Nº 11.723). Los artículos relevantes incluyen:
     
-    - Artículo 1: Establece que la propiedad intelectual está protegida por la ley.
-    - Artículo 2: Define las obras protegidas por la ley, que incluyen los programas de computación (software).
-    - Artículo 71: Establece las sanciones por violación de los derechos de autor, que pueden incluir el pago de daños y perjuicios.
+- Artículo 1: Establece que la propiedad intelectual está protegida por la ley.
+- Artículo 2: Define las obras protegidas por la ley, que incluyen los programas de computación (software).
+- Artículo 71: Establece las sanciones por violación de los derechos de autor, que pueden incluir el pago de daños y perjuicios.
 
 2. **Acciones Penales por Delitos Informáticos**:
 
