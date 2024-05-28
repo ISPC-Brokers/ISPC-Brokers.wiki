@@ -15,6 +15,7 @@ Los socios fundadores deben acordar los términos y condiciones de su relación,
 Se recomienda redactar un contrato de accionistas o socios que establezca las reglas de funcionamiento interno, la toma de decisiones, las poíticas de la empresa y los procedimientos internos.
 
 _2. Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente._
+
 El código programado debe cumplir con las leyes de propiedad intelectual y no infringir derechos de autor. Las bases de datos deben cumplir con las regulaciones de protección de datos personales y garantizar la privacidad de los usuarios.
 Los requerimientos que debe cumplir el código programado y las bases de datos están principalmente establecidos en la Ley Nacional de Protección de Datos Personales (Ley N° 25.326)
 
